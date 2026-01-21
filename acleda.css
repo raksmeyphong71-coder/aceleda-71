@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #0c2d57;
+}
+
+.nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+.logo img {
+    height: 50px;
+    margin-left: 50%;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.menu ul li {
+    position: relative;
+}
+
+.menu ul li a {
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu ul li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+}
+.menu ul li img {
+    height: 20px;
+    cursor: pointer;
+    margin-left: 20px auto;
+}
+.drop1 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 220px;
+    background-color: #0c2d57;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 0;
+    transition: height 300ms ease-in-out;
+    z-index: 100;
+}
+
+.menu ul li:hover .drop1 {
+    height: 260px;
+}
+
+.drop1 ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.drop1 ul li a {
+    font-size: 13px;
+    padding: 10px 15px;
+}
+
+.drop1 ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+.menu ul li i {
+    transition: transform 200ms ease-in-out;
+}
+
+.menu ul li:hover i {
+    transform: rotate(180deg);
+}
+.section {
+    background-color: #121233;
+}
+
+.section .menu {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section .menu ul li a {
+    color: #fff;
+    font-size: 12px;
+}
+.drop2 {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 260px;
+    background-color: #121233;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 0;
+    transition: height 300ms ease-in-out;
+    z-index: 99;
+}
+
+.section .menu ul li:first-child:hover .drop2 {
+    height: 260px;
+}
+
+.drop2 ul {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.drop2 ul li a {
+    padding: 10px;
+    font-size: 14px;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.drop2 ul li a:hover {
+    color: #09c3ff;
+    text-decoration: underline;
+}
+.section .menu ul li:first-child > a {
+    color: #09c3ff;
+}
+.section .menu ul li:first-child:hover i {
+    transform: rotate(360deg);
+}
